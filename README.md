@@ -8,9 +8,7 @@
 <p>
   <img width="250" align='left' src="assets/map.png" style="margin-right: 20px;">
 </p>
-<p>Current student at <strong>Télécom Nancy'</strong>s engineering school, I am attending a MSc in <strong>Computer Science</strong>.</p> I have found a passion for <strong>testing, breaking and innovating</strong> in the <strong>AI</strong> field or in programming.
-
-I also have a strong interest in <strong>substainable development</strong> and <strong>ethical AI</strong>.
+<p>Current student at <strong>Télécom Nancy'</strong>s engineering school, I am attending a MSc in <strong>Computer Science</strong>.</p> I have found a passion for <strong>testing, breaking and innovating</strong> in the <strong>AI</strong> field or in programming. I also have a strong interest in <strong>substainable development</strong> and <strong>ethical AI</strong>.
 
 <br></br>
 <br></br>
