@@ -1,0 +1,65 @@
+<svg fill="none" viewBox="0 0 800 400" width="800" height="400" xmlns="http://www.w3.org/2000/svg">
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>
+        .container {
+          width: 800px;
+          height: 400px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          background: linear-gradient(135deg, #000000 0%, #1a1a2e 100%);
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+          border-radius: 24px;
+          overflow: hidden;
+          position: relative;
+        }
+
+        @keyframes shift {
+          0% { background-position: 0% 50%; }
+          50% { background-position: 100% 50%; }
+          100% { background-position: 0% 50%; }
+        }
+
+        .holographic-text {
+          font-size: 80px;
+          font-weight: 900;
+          text-transform: uppercase;
+          letter-spacing: -3px;
+          background: linear-gradient(
+            45deg,
+            #ff0080,
+            #ff8c00,
+            #40e0d0,
+            #ff0080,
+            #ff8c00,
+            #40e0d0
+          );
+          background-size: 400% 400%;
+          -webkit-background-clip: text;
+          background-clip: text;
+          color: transparent;
+          animation: shift 8s ease infinite;
+          filter: drop-shadow(0 0 20px rgba(255, 0, 128, 0.4));
+        }
+
+        .label {
+          position: absolute;
+          bottom: 40px;
+          left: 50%;
+          transform: translateX(-50%);
+          color: rgba(255, 255, 255, 0.5);
+          font-size: 14px;
+          text-transform: uppercase;
+          letter-spacing: 5px;
+          font-weight: 600;
+        }
+      </style>
+
+      <div class="container">
+        <div class="holographic-text">Welcome !</div>
+        <div class="label">Théo Audurier profile's</div>
+      </div>
+    </div>
+  </foreignObject>
+</svg>
